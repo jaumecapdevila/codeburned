@@ -1,0 +1,26 @@
+{
+  "name": "codeburn",
+  "displayName": "CodeBurn",
+  "description": "Zedburn for VSCode",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.105.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Zenburn",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Zenburn.json"
+      },
+      {
+        "label": "Zenburn HC",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Zenburn HC.json"
+      }
+    ]
+  }
+}
