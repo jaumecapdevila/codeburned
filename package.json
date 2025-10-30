@@ -1,9 +1,10 @@
 {
   "name": "codeburned",
-  "icon": "resources/codeburned.png",
+  "icon": "resources/icon.png",
   "displayName": "Codeburned",
-  "description": "Zedburn port for VSCode with some modifications.",
+  "description": "A tailored Zenburn port for VS Code.",
   "version": "0.0.1",
+  "license": "MIT",
   "engines": {
     "vscode": "^1.105.0"
   },
