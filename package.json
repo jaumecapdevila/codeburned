@@ -1,5 +1,6 @@
 {
   "name": "codeburned",
+  "icon": "resources/codeburned.png",
   "displayName": "Codeburned",
   "description": "Zedburn port for VSCode with some modifications.",
   "version": "0.0.1",
