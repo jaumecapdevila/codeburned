@@ -1,7 +1,7 @@
 {
-  "name": "codeburn",
-  "displayName": "CodeBurn",
-  "description": "Zedburn for VSCode",
+  "name": "codeburned",
+  "displayName": "Codeburned",
+  "description": "Zedburn port for VSCode with some modifications.",
   "version": "0.0.1",
   "engines": {
     "vscode": "^1.105.0"
@@ -12,14 +12,14 @@
   "contributes": {
     "themes": [
       {
-        "label": "Zenburn",
+        "label": "Codeburned",
         "uiTheme": "vs-dark",
-        "path": "./themes/Zenburn.json"
+        "path": "./themes/Codeburned.json"
       },
       {
-        "label": "Zenburn HC",
+        "label": "Codeburned Contrast",
         "uiTheme": "vs-dark",
-        "path": "./themes/Zenburn HC.json"
+        "path": "./themes/Codeburned Contrast.json"
       }
     ]
   }

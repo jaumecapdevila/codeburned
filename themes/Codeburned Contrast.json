@@ -158,7 +158,7 @@
     "titleBar.inactiveForeground": "#CCCCBC",
     "walkThrough.embeddedEditorBackground": "#242424"
   },
-  "name": "Zenburn",
+  "name": "Codeburned Contrast",
   "tokenColors": [
     {
       "name": "Comment",
